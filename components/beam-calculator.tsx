@@ -51,7 +51,7 @@ export function BeamCalculator() {
         {/* The beam gets thinner as it empties, as in the program. */}
         <div aria-hidden className="mb-8 flex h-20 items-center">
           <span className="h-20 w-4 shrink-0 rounded-md bg-navy" />
-          <span className="weave-twill grow" style={{ height: `${8 + 56 * Math.min(1, (values.beam || 0) / 3000)}px` }} />
+          <span className="weave-twill grow transition-[height] duration-500 ease-out" style={{ height: `${8 + 56 * Math.min(1, (values.beam || 0) / 3000)}px` }} />
           <span className="h-20 w-4 shrink-0 rounded-md bg-navy" />
         </div>
         <div aria-live="polite">

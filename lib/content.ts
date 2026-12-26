@@ -1,8 +1,9 @@
 import type { Shot } from "@/components/ui";
 
-type Feature = { name: string; text: string; shot?: Shot; alt?: string };
+export type Part = "looms" | "entry" | "beams" | "yarn" | "orders" | "wages" | "bill" | "roles" | "languages";
+type Feature = { name: string; text: string; part?: Part; shot?: Shot; alt?: string };
 
-/** The pages about what VAN does. A feature without a picture stands in the list at the end of its page. */
+/** The pages about what VAN does. A feature with neither a part nor a picture stands in the list at the end of its page. */
 export const areas: { slug: string; title: string; heading: string; text: string; features: Feature[] }[] = [
   {
     slug: "factory",
@@ -10,10 +11,10 @@ export const areas: { slug: string; title: string; heading: string; text: string
     heading: "Your factory, loom by loom",
     text: "Looms, beams, yarn, taka and people. See what runs, what stands still and why.",
     features: [
-      { name: "Machines", text: "A card for every machine, floor by floor: metres, weaver, fabric, time lost and how long the beam lasts.", shot: "machines", alt: "Cards of six looms with metres, target, weaver, fabric and beam left" },
-      { name: "Daily entry", text: "One loom after the other, made for speed. Type the metres, press Enter. Or fill a whole table at once.", shot: "entry", alt: "Entering 28.4 metres for loom 23" },
-      { name: "Beams", text: "Which beam is ready, which one ends first, and in how many shifts.", shot: "beams", alt: "Beams that are ready, on looms and being made" },
-      { name: "Yarn", text: "Your lots, what is left and how many days it lasts. A trader’s yarn is never mixed with your own.", shot: "yarn", alt: "Four yarns with kilos and days left" },
+      { name: "Machines", text: "A card for every machine, floor by floor: metres, weaver, fabric, time lost and how long the beam lasts.", part: "looms" },
+      { name: "Daily entry", text: "One loom after the other, made for speed. Type the metres, press Enter. Or fill a whole table at once.", part: "entry" },
+      { name: "Beams", text: "Which beam is ready, which one ends first, and in how many shifts.", part: "beams" },
+      { name: "Yarn", text: "Your lots, what is left and how many days it lasts. A trader’s yarn is never mixed with your own.", part: "yarn" },
       { name: "Fabric", text: "Every taka with its number, metres, grade and fault, with stickers to print. More than 80 fabric types are known by name.", shot: "fabric", alt: "Taka in stock, sorted by fabric" },
       { name: "People", text: "Attendance, advances and wage slips. Work on a machine counts as present by itself.", shot: "attendance", alt: "Attendance of one shift" },
       { name: "On a TV", text: "The machines in large letters for the factory floor.", shot: "tv", alt: "Ten looms in large letters on a television" },
@@ -27,9 +28,9 @@ export const areas: { slug: string; title: string; heading: string; text: string
     heading: "From the taka to the payment",
     text: "Pick the taka, make the GST bill, and stock and accounts follow.",
     features: [
-      { name: "GST bills", text: "CGST, SGST and IGST, HSN, copies, challans and credit notes. Add a UPI code to pay, and send the bill by WhatsApp.", shot: "bill", alt: "A GST bill with the buttons Print, Save as PDF and WhatsApp" },
-      { name: "Orders", text: "What is woven, what is in stock, and a ready date worked out from what the looms make.", shot: "orders", alt: "Four orders: late, ready to send, will be late and on time" },
-      { name: "Wages", text: "They come from the daily entry, by metre, shift or month.", shot: "wages", alt: "Wages of the weavers for half a month" },
+      { name: "GST bills", text: "CGST, SGST and IGST, HSN, copies, challans and credit notes. Add a UPI code to pay, and send the bill by WhatsApp.", part: "bill" },
+      { name: "Orders", text: "What is woven, what is in stock, and a ready date worked out from what the looms make.", part: "orders" },
+      { name: "Wages", text: "They come from the daily entry, by metre, shift or month.", part: "wages" },
       { name: "GST of the month", text: "Lists for GSTR-1, and files for e-invoices and e-way bills that you upload on the government’s sites.", shot: "gst", alt: "GST on sales, credit on purchases and the list by HSN" },
       { name: "Cost and profit", text: "What one metre of each fabric leaves after its yarn and its weaver.", shot: "cost", alt: "Five fabrics with selling price, yarn, wage and what is left over" },
       { name: "Accounts", text: "Who owes what, payments, purchases, and the cash and bank book." },
@@ -41,10 +42,11 @@ export const areas: { slug: string; title: string; heading: string; text: string
     slug: "everyone",
     title: "For everyone",
     heading: "Easy for everyone who uses it",
-    text: "For the owner, the supervisor and the office. In English, Gujarati and Hindi, changed with one click.",
+    text: "For the owner, the supervisor and the office. In English, Gujarati and Hindi, in the light or in the dark.",
     features: [
+      { name: "Three languages", text: "Everyone reads VAN in their own language.", part: "languages" },
       { name: "Easy to begin", text: "Bring in lists from Excel, Tally or Vyapar, and see everything before it is added.", shot: "bring", alt: "Bringing in a list from Excel, Tally or Vyapar" },
-      { name: "Each person sees their part", text: "Several people work at once, each with a role. A supervisor enters the work and never sees rates, wages or accounts.", shot: "access", alt: "An owner and a supervisor with what each may do" },
+      { name: "Each person sees their part", text: "Several people work at once, each with a role. A supervisor enters the work and never sees rates, wages or accounts.", part: "roles" },
       { name: "Light or dark", text: "Choose the look that is easy on your eyes, and arrange the Today page by dragging.", shot: "today-dark", alt: "The Today page in the dark look" },
       { name: "Works when the internet stops", text: "The daily work is kept on the PC and sent when the line is back. A new bill needs the internet, so that two PCs never use the same number." },
       { name: "The day by WhatsApp", text: "A few lines about the day, sent to whom you choose." },

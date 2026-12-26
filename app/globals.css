@@ -17,7 +17,20 @@
 
 @layer base {
   html {
-    scroll-padding-top: 6rem;
+    scroll-padding-top: 7rem;
+    scrollbar-color: #b9c6d3 var(--color-off);
+  }
+  p,
+  dd {
+    text-wrap: balance;
+  }
+  table {
+    font-variant-numeric: tabular-nums;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      transition-duration: 0s !important;
+    }
   }
   ::selection {
     background: var(--color-sky);
