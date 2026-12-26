@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "./weaves.css";
+
+/* The colours of the program (theme.css there). */
+@theme {
+  --color-ink: #282b30;
+  --color-soft: #505d6b;
+  --color-navy: #2b5797;
+  --color-deep: #1f4378;
+  --color-sky: #7cc4f0;
+  --color-pale: #d3e9f8;
+  --color-ground: #dde6ee;
+  --color-line: #d5dde3;
+  --color-off: #f9f7f2;
+  --font-sans: var(--font-latin), var(--font-gujarati), var(--font-devanagari), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 6rem;
+  }
+  ::selection {
+    background: var(--color-sky);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-sky);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@utility title {
+  font-weight: 600;
+  letter-spacing: -0.028em;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+/* The linen that lies under everything in the program, so that its pictures have no edge. */
+@utility linen {
+  background: var(--color-ground) url("/linen.png");
+}
