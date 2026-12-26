@@ -15,8 +15,8 @@ export function Languages() {
   const { name, window, phone } = languages.find((l) => l.code === code)!;
   const alt = `The Today page of VAN in ${name}: metres woven, target, machines running and what needs you now`;
   return (
-    <div className="linen overflow-hidden rounded-[1.75rem] p-4 md:rounded-[2.5rem] md:p-10 lg:px-20">
-      <div role="group" aria-label="Language of the program" className="mx-auto mb-4 flex w-fit rounded-full bg-off p-1 md:mb-8">
+    <div className="linen overflow-hidden rounded-[1.75rem] p-4 md:rounded-[2.5rem] md:p-8 lg:px-20 lg:pb-14">
+      <div role="group" aria-label="Language of the program" className="mx-auto mb-4 flex w-fit gap-1 rounded-full bg-off p-1 md:mb-8">
         {languages.map((l) => (
           <button
             key={l.code}

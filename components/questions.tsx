@@ -7,7 +7,7 @@ export function Questions({ items }: { items: string[][] }) {
             {question}
             <span aria-hidden className="relative size-5 shrink-0 before:absolute before:inset-x-0 before:top-[9px] before:h-0.5 before:bg-navy after:absolute after:inset-y-0 after:left-[9px] after:w-0.5 after:bg-navy group-open:after:hidden" />
           </summary>
-          <p className="max-w-[62ch] pb-7 text-lg text-soft">{answer}</p>
+          <p className="max-w-[62ch] pb-7 text-pretty text-lg text-soft">{answer}</p>
         </details>
       ))}
     </div>

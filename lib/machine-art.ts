@@ -15,3 +15,21 @@ export const MACHINE_ART = {
   tfo:
     '<path class="f" d="M15 16h8l5 20H10zM41 16h8l5 20H36z"/><path d="M15 16h8l5 20H10zM41 16h8l5 20H36zM6 42h52M19 36v6M45 36v6"/><path class="mv thin" d="M19 16c0-5 13-3 13-11M45 16c0-5-13-3-13-11"/><path d="M29 5h6"/>',
 }
+
+/** The icons of the program. */
+export const ICONS: Record<string, { line: string; fill?: string }> = {
+  home: { line: 'M2.5 17V8l5 3.2V8l5 3.2V3H16v14zM2 17h16', fill: 'M5 13h8v4H5z' },
+  grid: { line: 'M3.5 2.5v15M16.5 2.5v15M3.5 5.5h13M7 5.5V10M10 5.5V10M13 5.5V10M3.5 10h13M3.5 14.5h13', fill: 'M3.5 10h13v4.5h-13z' },
+  pen: { line: 'M10.5 3.5h-7v13h13v-7M8 12l.7-2.8L15.5 2.4l2.1 2.1-6.8 6.8z', fill: 'M3.5 13h13v3.5h-13z' },
+  cone: { line: 'M8.2 2.5h3.6L14.6 14H5.4zM3.5 17h13M7.3 6.5l5.7 1.6', fill: 'M6.5 9.5l6.9 1.9.8 2.6H5.4z' },
+  roll: { line: 'M4.5 2.5v15M15.5 2.5v15M1.5 10h3M15.5 10h3M4.5 5.5h11M4.5 14.5h11M8 5.5v9M12 5.5v9', fill: 'M4.5 5.5h11v9h-11z' },
+  cloth: { line: 'M3 5.5a2.5 2.5 0 0 1 5 0V17h9.5V5.5A2.5 2.5 0 0 0 15 3H5.5M3 5.5V8h5', fill: 'M8 10.5h9.5V17H8z' },
+  bill: { line: 'M4.5 2.5h11v15L12.8 16 10 17.5 7.2 16l-2.7 1.5zM7.5 5.3h5M7.5 7.8h5M8 5.3c4.2 0 4.2 4.8 0 4.8l3.7 3.4', fill: 'M4.5 13h11v4.5L12.8 16 10 17.5 7.2 16l-2.7 1.5z' },
+  book: { line: 'M4 2.5h12v15H4zM8 2.5v15M10.7 6.5h2.8M10.7 9.5h2.8', fill: 'M4 2.5h4v15H4z' },
+  people: { line: 'M7 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM1.5 17v-1.5A4.5 4.5 0 0 1 6 11h2a4.5 4.5 0 0 1 4.5 4.5V17zM13 3.4a3 3 0 0 1 0 5.2M14.8 11.3a4.5 4.5 0 0 1 3.7 4.2V17', fill: 'M1.5 17v-1.5A4.5 4.5 0 0 1 6 11h2a4.5 4.5 0 0 1 4.5 4.5V17z' },
+  truck: { line: 'M1.5 4.5h10V14h-10zM11.5 8h3.8l3.2 3v3h-7M5.5 17a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4zM14.5 17a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4z', fill: 'M1.5 9h10v5h-10z' },
+  coin: { line: 'M2 4.5h16v11H2zM12.7 10a2.7 2.7 0 1 1-5.4 0 2.7 2.7 0 0 1 5.4 0M4.8 10h.1M15.1 10h.1', fill: 'M12.7 10a2.7 2.7 0 1 1-5.4 0 2.7 2.7 0 0 1 5.4 0' },
+  check: { line: 'm4 10.5 4 4 8-9' },
+  minus: { line: 'M4 10h12' },
+  plus: { line: 'M10 4v12M4 10h12' },
+};

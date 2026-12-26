@@ -29,7 +29,7 @@ export function Header({ links }: { links: string[][] }) {
         <nav aria-label="Main" className="mr-auto hidden gap-8 font-medium lg:flex">
           {items("")}
         </nav>
-        <TrialButton className="bg-navy px-4 py-2.5 text-off hover:bg-deep max-[23rem]:text-sm md:px-5" />
+        <TrialButton className="bg-navy px-4 py-2.5 text-off hover:bg-deep max-[23rem]:text-sm max-sm:hidden md:px-5" />
         <button type="button" popoverTarget="menu" aria-label="Menu" className="-mr-2 grid size-11 cursor-pointer place-items-center lg:hidden">
           <span aria-hidden className="h-2.5 w-6 border-y-2 border-ink" />
         </button>

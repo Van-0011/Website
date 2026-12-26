@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Steps } from "@/components/steps";
 import { TrialButton } from "@/components/trial";
 import { h1, h2, wrap } from "@/components/ui";
 
@@ -38,8 +37,6 @@ export default function PricePage() {
           <p className="mt-8 max-w-[44ch] text-lg">When the time is over, you have 7 more days to pay. After that you can still read everything, but you cannot add anything new.</p>
         </section>
       </div>
-      <h2 className={`${h2} mt-24 mb-12 md:mt-40`}>Start in four steps</h2>
-      <Steps />
     </div>
   );
 }
