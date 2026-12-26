@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { base } from "@/lib/site";
 import { TrialButton } from "./trial";
 import { wrap } from "./ui";
 
@@ -24,7 +25,7 @@ export function Header({ links }: { links: string[][] }) {
     <header className="sticky top-0 z-30 bg-off">
       <div className={`${wrap} flex h-18 items-center gap-3 md:h-20`}>
         <Link href="/" className="mr-auto lg:mr-10">
-          <img src="/van-logo.svg" alt="VAN" width={104} height={34} className="h-[30px] w-auto md:h-[34px]" />
+          <img src={`${base}/van-logo.svg`} alt="VAN" width={104} height={34} className="h-[30px] w-auto md:h-[34px]" />
         </Link>
         <nav aria-label="Main" className="mr-auto hidden gap-8 font-medium lg:flex">
           {items("")}
