@@ -54,5 +54,5 @@
 }
 /* The linen that lies under everything in the program, so that its pictures have no edge. */
 @utility linen {
-  background: var(--color-ground) url("/linen.png");
+  background: var(--color-ground) url("./linen.png");
 }

@@ -5,7 +5,7 @@ import { Header } from "@/components/header";
 import { Trial } from "@/components/trial";
 import { wrap } from "@/components/ui";
 import { areas } from "@/lib/content";
-import { siteUrl, trialLink } from "@/lib/site";
+import { base, siteUrl, trialLink } from "@/lib/site";
 import "./globals.css";
 
 // The letters of the program itself.
@@ -57,7 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </main>
         <footer className={`${wrap} grid grid-cols-2 gap-x-8 gap-y-12 py-16 md:grid-cols-[2fr_1fr_1fr_1fr]`}>
           <div className="max-md:col-span-2">
-            <img src="/van-logo.svg" alt="VAN" width={104} height={34} />
+            <img src={`${base}/van-logo.svg`} alt="VAN" width={104} height={34} />
             <p className="mt-4 max-w-[30ch] text-soft">Software for weaving factories, from yarn to payment.</p>
           </div>
           {column("The program", product)}

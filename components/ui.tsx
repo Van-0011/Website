@@ -1,4 +1,5 @@
 import shots from "@/lib/shots.json";
+import { base } from "@/lib/site";
 import { MACHINE_ART } from "@/lib/machine-art";
 
 export type Shot = keyof typeof shots;
@@ -15,8 +16,8 @@ export function Picture({ shot, alt, sizes, className = "", first }: { shot: Sho
   const [width, height] = shots[shot];
   return (
     <img
-      src={`/app/${shot}.webp`}
-      srcSet={`/app/${shot}-900.webp ${Math.min(900, width)}w, /app/${shot}.webp ${width}w`}
+      src={`${base}/app/${shot}.webp`}
+      srcSet={`${base}/app/${shot}-900.webp ${Math.min(900, width)}w, ${base}/app/${shot}.webp ${width}w`}
       sizes={sizes}
       width={width}
       height={height}

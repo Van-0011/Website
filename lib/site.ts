@@ -1,9 +1,11 @@
 // Your WhatsApp number with country code, digits only. Example: "919876543210"
 const whatsappNumber = "";
 
-// The address of this website, once you have one. Example: "https://example.com"
-// A link that is shared on WhatsApp shows its picture only when this is filled in.
-export const siteUrl: string = "";
+// The address of this website. Change it here when you have your own, for example "https://example.com"
+export const siteUrl: string = "https://van-0011.github.io/Website";
+
+// The folder of that address, "/Website". Next.js puts it before links, but not before pictures.
+export const base = siteUrl && new URL(siteUrl).pathname.replace(/\/$/, "");
 
 if (whatsappNumber && !/^\d{10,15}$/.test(whatsappNumber)) {
   throw new Error("lib/site.ts: whatsappNumber must be digits only, with the country code");
